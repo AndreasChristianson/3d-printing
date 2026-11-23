@@ -1,5 +1,7 @@
 # 3d-printing
 
+Printer settings: OrcaSlicer profiles and on-machine Klipper/OctoPrint configs. CAD sources and model files live in [3d-printing-designs](https://github.com/AndreasChristianson/3d-printing-designs).
+
 Git-tracked OrcaSlicer configs for a modded Anycubic Kobra Max running Klipper (reachable at `http://klipper2/`). Slicing happens in the OrcaSlicer GUI; this repo tracks the settings so changes are reviewable.
 
 ## Layout
@@ -12,8 +14,8 @@ slicer/         # OrcaSlicer host-side profiles (slicing settings)
 printer/        # on-machine host/firmware configs, one dir per printer
   kobra-max/    # Klipper configs from klipper2 (printer.cfg, moonraker.conf, ...)
   ender-3-v3-se/ # OctoPrint configs from octopi3 (config.yaml, printerProfiles/, ...)
-models/         # STL / 3MF inputs (commit small ones; consider git-lfs for large)
-docs/           # reference notes (e.g., Cura-extracted settings)
+hardware/       # current-setup and upgrade notes
+presentation/   # Voron 2.4 proposal deck (Marp)
 sync-from-orca.sh  # copy GUI-saved profiles into slicer/ for git review
 ```
 
@@ -49,7 +51,7 @@ brew install --cask orcaslicer
 
 ## Porting from Cura
 
-If you're migrating from Cura, see [`docs/cura-extracted.md`](docs/cura-extracted.md) — it has the relevant Kobra Max settings pulled from a Cura 5.12 install, structured for hand-porting into OrcaSlicer's GUI.
+The Cura-extracted Kobra Max notes moved to [3d-printing-designs](https://github.com/AndreasChristianson/3d-printing-designs) (`docs/cura-extracted.md`).
 
 ## Klipper notes
 

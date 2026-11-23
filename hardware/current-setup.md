@@ -81,7 +81,7 @@ air escaping). Filament is kept dry through the whole path:
 |------|--------|
 | Slicer | OrcaSlicer (GUI workflow) |
 | Slicer configs | Git-tracked in this repo (`configs/machine`, `configs/filament`, `configs/process`) |
-| CAD | OpenSCAD (`scad/` dir, rendered via `openscad -o`) |
+| CAD | OpenSCAD (sources in the [3d-printing-designs](https://github.com/AndreasChristianson/3d-printing-designs) repo, rendered via `openscad -o`) |
 | Firmware UI (Kobra Max) | Klipper / Moonraker at `http://klipper2/` |
 | Firmware UI (Ender 3 V3 SE) | OctoPrint 1.11.2 on a Raspberry Pi 4B (4 GB) _(TBC hostname/URL)_ |
 
