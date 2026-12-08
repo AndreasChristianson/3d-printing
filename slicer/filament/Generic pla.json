@@ -10,6 +10,9 @@
 		"1",
 		"1"
 	],
+	"filament_cooling_moves": [
+		"0"
+	],
 	"filament_cost": [
 		"14.24"
 	],

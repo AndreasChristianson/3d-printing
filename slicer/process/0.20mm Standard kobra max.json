@@ -14,7 +14,6 @@
 		"1000"
 	],
 	"elefant_foot_compensation": "0.1",
-	"enable_prime_tower": "0",
 	"filename_format": "{input_filename_base}_{filament_type[initial_tool]}_{printer_model}_{scale[0]}.gcode",
 	"first_layer_flow_ratio": "1.05",
 	"from": "User",

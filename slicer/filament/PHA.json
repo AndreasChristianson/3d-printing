@@ -10,6 +10,9 @@
 		"0",
 		"0"
 	],
+	"filament_cooling_moves": [
+		"0"
+	],
 	"filament_extruder_variant": [
 		"Direct Drive Standard",
 		"Direct Drive High Flow",
