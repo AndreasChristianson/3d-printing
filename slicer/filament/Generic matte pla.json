@@ -32,9 +32,6 @@
 	"from": "User",
 	"inherits": "Generic PLA @System",
 	"name": "Generic matte pla",
-	"nozzle_temperature": [
-		"218"
-	],
 	"overhang_fan_speed": [
 		"70"
 	],

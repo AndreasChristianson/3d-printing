@@ -6,21 +6,46 @@
 		"#FFFF00"
 	],
 	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
 		"1"
 	],
 	"filament_cost": [
 		"13"
 	],
 	"filament_extruder_variant": [
-		"Direct Drive Standard"
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
 	],
 	"filament_flow_ratio": [
+		"0.99",
+		"0.9408",
+		"0.9408",
+		"0.9408",
+		"0.9408",
 		"0.9408"
 	],
 	"filament_max_volumetric_speed": [
+		"14",
+		"14",
+		"14",
+		"14",
+		"14",
 		"14"
 	],
 	"filament_retraction_length": [
+		"0.8",
+		"0.8",
+		"0.8",
+		"0.8",
+		"0.8",
 		"0.8"
 	],
 	"filament_settings_id": [
@@ -39,12 +64,27 @@
 	"inherits": "Generic PETG @System",
 	"name": "petg",
 	"nozzle_temperature": [
+		"240",
+		"240",
+		"240",
+		"240",
+		"240",
 		"240"
 	],
 	"nozzle_temperature_initial_layer": [
+		"240",
+		"240",
+		"240",
+		"240",
+		"240",
 		"240"
 	],
 	"pressure_advance": [
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021",
 		"0.021"
 	],
 	"slow_down_layer_time": [
