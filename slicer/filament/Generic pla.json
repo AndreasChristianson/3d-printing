@@ -25,7 +25,7 @@
 		"Bowden Extra High Flow"
 	],
 	"filament_flow_ratio": [
-		"nil",
+		"0.99",
 		"0.9408",
 		"0.9408",
 		"0.9408",

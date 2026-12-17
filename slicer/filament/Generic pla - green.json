@@ -1,0 +1,77 @@
+{
+	"default_filament_colour": [
+		"#21FF06"
+	],
+	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"filament_cooling_moves": [
+		"0"
+	],
+	"filament_cost": [
+		"14.24"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.99",
+		"0.9408",
+		"0.9408",
+		"0.9408",
+		"0.9408",
+		"0.9408"
+	],
+	"filament_max_volumetric_speed": [
+		"20",
+		"20",
+		"20",
+		"20",
+		"20",
+		"20"
+	],
+	"filament_settings_id": [
+		"Generic pla - green"
+	],
+	"filament_shrink": [
+		"99.56%"
+	],
+	"from": "User",
+	"inherits": "Generic PLA @System",
+	"name": "Generic pla - green",
+	"nozzle_temperature": [
+		"220",
+		"210",
+		"210",
+		"210",
+		"210",
+		"210"
+	],
+	"nozzle_temperature_initial_layer": [
+		"222",
+		"212",
+		"212",
+		"212",
+		"212",
+		"212"
+	],
+	"pressure_advance": [
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021"
+	],
+	"version": "2.3.2.60"
+}
