@@ -6,7 +6,7 @@
 		"1"
 	],
 	"fan_max_speed": [
-		"80"
+		"100"
 	],
 	"fan_min_speed": [
 		"50"
@@ -21,7 +21,7 @@
 		"Direct Drive Standard"
 	],
 	"filament_max_volumetric_speed": [
-		"200"
+		"15"
 	],
 	"filament_notes": [
 		"Phosphor-filled PLA: strings more than plain PLA and is abrasive (hardened nozzle; wears the cutter blade faster). Based on Generic matte pla: 7 C cooler, longer/faster retract, more fan. PA not tuned yet."
