@@ -3,24 +3,54 @@
 		"#0F7001"
 	],
 	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
 		"1"
 	],
-	"fan_max_speed": [
-		"100"
-	],
 	"fan_min_speed": [
+		"35",
+		"35",
+		"35",
+		"35",
+		"35",
 		"35"
 	],
 	"filament_cost": [
 		"15"
 	],
 	"filament_extruder_variant": [
-		"Direct Drive Standard"
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.99",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
 	],
 	"filament_max_volumetric_speed": [
+		"15",
+		"15",
+		"15",
+		"15",
+		"15",
 		"15"
 	],
 	"filament_retraction_length": [
+		"0.8",
+		"0.8",
+		"0.8",
+		"0.8",
+		"0.8",
 		"0.8"
 	],
 	"filament_settings_id": [
@@ -32,10 +62,31 @@
 	"from": "User",
 	"inherits": "Generic PLA @System",
 	"name": "Generic matte pla",
+	"nozzle_temperature": [
+		"225",
+		"220",
+		"220",
+		"220",
+		"220",
+		"220"
+	],
+	"nozzle_temperature_initial_layer": [
+		"225",
+		"220",
+		"220",
+		"220",
+		"220",
+		"220"
+	],
 	"overhang_fan_speed": [
 		"70"
 	],
 	"pressure_advance": [
+		"0.042",
+		"0.021",
+		"0.021",
+		"0.021",
+		"0.021",
 		"0.021"
 	],
 	"temperature_vitrification": [

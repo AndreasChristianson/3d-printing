@@ -2,15 +2,15 @@
 	"compatible_printers": [
 		"MyKlipper 0.4 nozzle"
 	],
+	"default_filament_colour": [
+		"#FF8000"
+	],
 	"enable_pressure_advance": [
 		"1",
 		"0",
 		"0",
 		"0",
 		"0",
-		"0"
-	],
-	"filament_cooling_moves": [
 		"0"
 	],
 	"filament_extruder_variant": [
@@ -22,15 +22,7 @@
 		"Bowden Extra High Flow"
 	],
 	"filament_flow_ratio": [
-		"0.98",
-		"nil",
-		"nil",
-		"nil",
-		"nil",
-		"nil"
-	],
-	"filament_retraction_length": [
-		"0.15",
+		"0.99",
 		"nil",
 		"nil",
 		"nil",
@@ -49,24 +41,13 @@
 	],
 	"inherits": "Generic PHA @System",
 	"name": "PHA",
-	"nozzle_temperature": [
-		"215",
-		"220",
-		"220",
-		"220",
-		"220",
-		"220"
-	],
-	"nozzle_temperature_initial_layer": [
-		"215",
-		"220",
-		"220",
-		"220",
-		"220",
-		"220"
-	],
-	"slow_down_layer_time": [
-		"1"
+	"pressure_advance": [
+		"0.042",
+		"0.02",
+		"0.02",
+		"0.02",
+		"0.02",
+		"0.02"
 	],
 	"version": "2.4.0.26"
 }
