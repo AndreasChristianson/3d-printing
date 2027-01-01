@@ -16,6 +16,8 @@ Getting the Kobra Max running (rescued in pieces from a friend's basement) was a
 building a **Voron** is a "for my own pleasure" project. Cost discipline still matters because
 the family is approving the budget — hence the menu + waypoints framing.
 
+> ℹ️ **Status (2026-10):** the Ender 3 V3 SE was given away, so it is no longer part of any fleet below. The Ender rows in the routes and phases are historical planning.
+
 ## Two candidate routes (different end states!)
 
 There are two strategies on the table, and they **end in different fleets**. The core question

@@ -13,7 +13,7 @@ slicer/         # OrcaSlicer host-side profiles (slicing settings)
   process/      # per-print profiles (layer height, infill, supports, speed)
 printer/        # on-machine host/firmware configs, one dir per printer
   kobra-max/    # Klipper configs from klipper2 (printer.cfg, moonraker.conf, ...)
-  ender-3-v3-se/ # OctoPrint configs from octopi3 (config.yaml, printerProfiles/, ...)
+  ender-3-v3-se/ # OctoPrint configs from octopi3 (Ender given away 2026-10; kept for reference)
 hardware/       # current-setup and upgrade notes
 presentation/   # Voron 2.4 proposal deck (Marp)
 sync-from-orca.sh  # copy GUI-saved profiles into slicer/ for git review

@@ -51,6 +51,8 @@ Details of the existing printer(s) and toolchain. Seeded from the repo + prior n
 
 ## Printer: Creality Ender 3 V3 SE
 
+> ℹ️ **Given away (2026-10):** the Ender is no longer in the fleet. This section and its configs under `printer/ender-3-v3-se/` are kept for reference only.
+
 | Area | Detail | Notes |
 |------|--------|-------|
 | Frame / base | Creality Ender 3 V3 SE | Mostly stock (no mods) |
@@ -83,7 +85,7 @@ air escaping). Filament is kept dry through the whole path:
 | Slicer configs | Git-tracked in this repo (`configs/machine`, `configs/filament`, `configs/process`) |
 | CAD | OpenSCAD (sources in the [3d-printing-designs](https://github.com/AndreasChristianson/3d-printing-designs) repo, rendered via `openscad -o`) |
 | Firmware UI (Kobra Max) | Klipper / Moonraker at `http://klipper2/` |
-| Firmware UI (Ender 3 V3 SE) | OctoPrint 1.11.2 on a Raspberry Pi 4B (4 GB) _(TBC hostname/URL)_ |
+| Firmware UI (Ender 3 V3 SE) | _(given away 2026-10)_ OctoPrint 1.11.2 on a Raspberry Pi 4B (4 GB) |
 
 ## Materials in use
 - Generic PLA (profile in `configs/filament/`)
@@ -96,7 +98,7 @@ air escaping). Filament is kept dry through the whole path:
 - [x] Probe / bed-leveling sensor — BLTouch (stock optical Z removed)
 - [~] Full list of existing mods — mostly captured; confirm PSU / linear rails (if any)
 - [ ] Other filaments regularly printed
-- [x] Ender 3 host — Raspberry Pi 4B (4 GB), OctoPrint 1.11.2; confirm hostname/URL
+- [x] ~~Ender 3 host — Raspberry Pi 4B (4 GB), OctoPrint 1.11.2~~ — Ender given away (2026-10)
 
 ## Maintenance / to-do (surfaced from config + diagnostics)
 Tracked as GitHub issues on the 3D Printing Build Board.
